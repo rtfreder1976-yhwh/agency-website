@@ -1,0 +1,141 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About" description="Learn about Systems Automation Co. — a Florence, Alabama automation agency helping businesses eliminate busywork and scale.">
+
+  <!-- Hero -->
+  <section class="pt-32 pb-16 md:pt-44 md:pb-20">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+          We believe no one should waste time on work a
+          <span class="text-electric-400"> machine can do better</span>
+        </h1>
+        <p class="mt-6 text-lg text-gray-400 max-w-2xl leading-relaxed">
+          Systems Automation Co. is a Florence, Alabama-based automation agency. We help businesses replace manual, repetitive workflows with intelligent systems that run 24/7.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-16">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold mb-6">The Problem We Solve</h2>
+          <div class="space-y-4 text-gray-400 leading-relaxed">
+            <p>
+              Most businesses run on duct tape. Spreadsheets that should be databases. Copy-paste workflows that should be automated. Follow-ups that happen "when someone remembers."
+            </p>
+            <p>
+              The result? Leads go cold. Invoices go unpaid. Opportunities slip through the cracks. And the team spends 20+ hours a week on work that adds zero value.
+            </p>
+            <p>
+              We fix that. We audit your workflows, identify the bottlenecks, and build custom automation systems that handle the repetitive work &mdash; so your team can focus on what actually moves the needle.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-2xl md:text-3xl font-bold mb-6">Why Florence, Alabama?</h2>
+          <div class="space-y-4 text-gray-400 leading-relaxed">
+            <p>
+              We're proudly based in the Shoals area. We know the local business landscape &mdash; the HVAC companies, the dental practices, the service businesses that are the backbone of this community.
+            </p>
+            <p>
+              But our work isn't limited by geography. We serve clients nationwide, building the same enterprise-grade automation systems that Fortune 500 companies use &mdash; at a fraction of the cost.
+            </p>
+            <p>
+              Whether you're a home services company in Muscle Shoals or a SaaS startup in Nashville, we build systems that scale with you.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="py-16 md:py-24 bg-white/[0.02]">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-12">How We Work</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        {[
+          {
+            icon: "M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z",
+            title: "Speed Over Perfection",
+            desc: "We deploy working systems in weeks, not months. We iterate based on real data, not endless planning meetings."
+          },
+          {
+            icon: "M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z M15 12a3 3 0 11-6 0 3 3 0 016 0z",
+            title: "Radical Transparency",
+            desc: "You see everything we build. No black boxes. No vendor lock-in. You own your systems, your data, and your workflows."
+          },
+          {
+            icon: "M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 11-18 0 9 9 0 0118 0z",
+            title: "ROI First",
+            desc: "Every automation we build has a clear return. If it won't save you time or make you money, we won't recommend it."
+          },
+        ].map(item => (
+          <div class="bg-white/[0.03] border border-white/5 rounded-2xl p-8">
+            <div class="w-12 h-12 bg-electric-500/10 rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-6 h-6 text-electric-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d={item.icon} />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold mb-3">{item.title}</h3>
+            <p class="text-gray-400 text-sm leading-relaxed">{item.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-2xl md:text-3xl font-bold text-center mb-4">Our Tech Stack</h2>
+      <p class="text-gray-400 text-center mb-12 max-w-xl mx-auto">We use best-in-class tools to build reliable, scalable automation systems.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        {[
+          { name: "GoHighLevel", desc: "CRM, funnels, SMS, email" },
+          { name: "n8n", desc: "Workflow automation engine" },
+          { name: "Claude AI", desc: "AI-powered intelligence" },
+          { name: "Stripe", desc: "Payment processing" },
+          { name: "Slack", desc: "Team notifications" },
+          { name: "Google Workspace", desc: "Docs, Sheets, Calendar" },
+          { name: "HubSpot", desc: "CRM & marketing" },
+          { name: "200+ Integrations", desc: "And counting" },
+        ].map(tool => (
+          <div class="bg-white/[0.03] border border-white/5 rounded-xl p-5 text-center hover:border-electric-500/20 transition-colors">
+            <div class="font-semibold text-sm mb-1">{tool.name}</div>
+            <div class="text-xs text-gray-500">{tool.desc}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 md:py-32">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="bg-gradient-to-br from-electric-500/10 to-navy-800/50 border border-electric-500/20 rounded-3xl p-12 md:p-16">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Let's talk about your workflows
+        </h2>
+        <p class="text-gray-400 text-lg max-w-xl mx-auto mb-8">
+          30 minutes. No sales pitch. Just a clear picture of what automation can do for your specific business.
+        </p>
+        <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-10 py-4 rounded-xl transition-colors text-lg">
+          Book a Discovery Call
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</Layout>

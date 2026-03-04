@@ -1,0 +1,144 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const caseStudies = [
+  {
+    company: "Shoals HVAC Services",
+    industry: "Home Services",
+    location: "Florence, AL",
+    challenge: "Losing 40% of inbound leads due to slow follow-up. Office staff manually entering data into three different systems. No review generation process.",
+    solution: "Deployed the Lead Generation Engine with speed-to-lead automation, CRM sync across all platforms, and a post-service review request sequence.",
+    results: [
+      { metric: "Response Time", before: "4+ hours", after: "Under 60 seconds" },
+      { metric: "Lead Conversion", before: "12%", after: "34%" },
+      { metric: "Monthly Reviews", before: "2-3", after: "15-20" },
+      { metric: "Admin Hours Saved", before: "0", after: "25 hrs/week" },
+    ],
+    quote: "We went from losing leads every day to having a system that follows up before I even know someone called. Our Google rating went from 3.8 to 4.7 in four months.",
+    person: "Owner",
+    packages: ["Lead Generation Engine"],
+  },
+  {
+    company: "River City Dental Group",
+    industry: "Dental Practice",
+    location: "Muscle Shoals, AL",
+    challenge: "New patient onboarding took 45 minutes of staff time per patient. Recall campaigns were inconsistent. Unpaid balances growing month over month.",
+    solution: "Implemented Operations Autopilot with automated patient onboarding, recall sequences, payment reminders, and a daily practice dashboard.",
+    results: [
+      { metric: "Onboarding Time", before: "45 min/patient", after: "5 min/patient" },
+      { metric: "Recall Rate", before: "38%", after: "72%" },
+      { metric: "Collections Rate", before: "81%", after: "96%" },
+      { metric: "Monthly Revenue", before: "Flat", after: "+$18K/mo" },
+    ],
+    quote: "The dashboard alone was worth it. I know exactly how the practice is performing before I walk in the door every morning. And the automated recall campaigns brought back patients we hadn't seen in years.",
+    person: "Practice Manager",
+    packages: ["Operations Autopilot"],
+  },
+  {
+    company: "TechBridge Consulting",
+    industry: "B2B Professional Services",
+    location: "Huntsville, AL",
+    challenge: "Consultants spending 10+ hours/week on admin tasks. No system for tracking proposal follow-ups. Content marketing was inconsistent.",
+    solution: "Full Stack deployment: Lead Gen for proposal tracking, Operations Autopilot for client management, Growth Accelerator for content repurposing and churn prevention.",
+    results: [
+      { metric: "Admin Time", before: "10+ hrs/week", after: "2 hrs/week" },
+      { metric: "Proposal Win Rate", before: "22%", after: "41%" },
+      { metric: "Content Output", before: "1 post/month", after: "12 posts/month" },
+      { metric: "Client Churn", before: "15%/quarter", after: "4%/quarter" },
+    ],
+    quote: "We're a 6-person firm that now operates like a 15-person firm. Every client gets white-glove treatment because the systems handle the repetitive work.",
+    person: "Managing Partner",
+    packages: ["Lead Generation Engine", "Operations Autopilot", "Growth Accelerator"],
+  },
+];
+---
+
+<Layout title="Case Studies" description="See how businesses in the Shoals area and beyond use our automation systems to save time and grow revenue.">
+
+  <!-- Hero -->
+  <section class="pt-32 pb-16 md:pt-44 md:pb-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+        Real results. <span class="text-electric-400">Real businesses.</span>
+      </h1>
+      <p class="mt-6 text-lg text-gray-400 max-w-2xl mx-auto">
+        See how local businesses use our automation systems to save dozens of hours every week and grow their revenue.
+      </p>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="pb-20 md:pb-32">
+    <div class="max-w-7xl mx-auto px-6 space-y-16">
+      {caseStudies.map((study, i) => (
+        <div class="bg-white/[0.03] border border-white/5 rounded-3xl overflow-hidden">
+          <div class="p-8 md:p-12 lg:p-16">
+            <!-- Header -->
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+              <div>
+                <div class="flex items-center gap-3 mb-2">
+                  <h2 class="text-2xl md:text-3xl font-bold">{study.company}</h2>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                  <span class="text-xs font-medium bg-white/5 text-gray-400 px-3 py-1 rounded-full">{study.industry}</span>
+                  <span class="text-xs font-medium bg-white/5 text-gray-400 px-3 py-1 rounded-full">{study.location}</span>
+                  {study.packages.map(pkg => (
+                    <span class="text-xs font-medium bg-electric-500/10 text-electric-400 px-3 py-1 rounded-full">{pkg}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            <!-- Challenge & Solution -->
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+              <div>
+                <h3 class="text-sm font-semibold text-red-400 uppercase tracking-wider mb-3">The Challenge</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">{study.challenge}</p>
+              </div>
+              <div>
+                <h3 class="text-sm font-semibold text-electric-400 uppercase tracking-wider mb-3">Our Solution</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">{study.solution}</p>
+              </div>
+            </div>
+
+            <!-- Results Grid -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+              {study.results.map(r => (
+                <div class="bg-white/[0.03] rounded-xl p-5 text-center">
+                  <div class="text-xs text-gray-500 mb-2">{r.metric}</div>
+                  <div class="text-sm text-red-400/70 line-through mb-1">{r.before}</div>
+                  <div class="text-2xl font-bold text-electric-400">{r.after}</div>
+                </div>
+              ))}
+            </div>
+
+            <!-- Quote -->
+            <div class="border-l-2 border-electric-500/40 pl-6">
+              <p class="text-gray-300 italic leading-relaxed">"{study.quote}"</p>
+              <p class="text-sm text-gray-500 mt-3">&mdash; {study.person}, {study.company}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 md:py-32 bg-white/[0.02]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Your business could be next
+      </h2>
+      <p class="text-gray-400 text-lg max-w-xl mx-auto mb-8">
+        Book a free discovery call and we'll show you exactly which automations will have the biggest impact on your business.
+      </p>
+      <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-10 py-4 rounded-xl transition-colors text-lg">
+        Book Your Free Discovery Call
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+</Layout>

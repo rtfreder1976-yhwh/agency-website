@@ -1,0 +1,220 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Services" description="Productized automation packages for lead generation, operations, and growth. See exactly what you get.">
+
+  <!-- Hero -->
+  <section class="pt-32 pb-16 md:pt-44 md:pb-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+        Automation that <span class="text-electric-400">pays for itself</span>
+      </h1>
+      <p class="mt-6 text-lg text-gray-400 max-w-2xl mx-auto">
+        Three productized packages. Clear pricing. Measurable ROI. Pick the system your business needs most, or combine them for full-stack automation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Package 1: Lead Generation Engine -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-white/[0.03] border border-white/5 rounded-3xl overflow-hidden">
+        <div class="p-8 md:p-12 lg:p-16">
+          <div class="flex flex-col lg:flex-row gap-12">
+            <div class="lg:w-1/2">
+              <div class="inline-flex items-center gap-2 bg-electric-500/10 text-electric-400 text-xs font-bold px-3 py-1 rounded-full mb-6">
+                PACKAGE 1
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold mb-4">Lead Generation Engine</h2>
+              <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                Stop losing leads to slow follow-up. We build an automated system that captures, scores, nurtures, and routes every lead &mdash; so your sales team only talks to qualified prospects.
+              </p>
+
+              <div class="flex items-baseline gap-2 mb-8">
+                <span class="text-4xl font-extrabold text-electric-400">$4,500</span>
+                <span class="text-gray-500">one-time setup</span>
+              </div>
+
+              <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-8 py-4 rounded-xl transition-colors">
+                Get Started
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="lg:w-1/2">
+              <h4 class="text-sm font-semibold text-gray-300 mb-6 uppercase tracking-wider">What's Included</h4>
+              <div class="grid sm:grid-cols-2 gap-4">
+                {[
+                  { title: "Lead Enrichment & Scoring", desc: "Auto-pull company data, score leads 1-100, route hot leads to your team instantly." },
+                  { title: "Speed-to-Lead Follow-Up", desc: "Personalized email sequences triggered within 60 seconds of form submission." },
+                  { title: "Review Request Automation", desc: "Timed review requests to happy customers with direct links to Google Reviews." },
+                  { title: "Spam Filter & Quality Router", desc: "Block disposable emails, score form quality, route leads to the right person." },
+                  { title: "Cold Outreach Sequencer", desc: "Multi-step email sequences with auto-stop on reply and Slack alerts." },
+                  { title: "Abandoned Cart Recovery", desc: "Automated recovery emails with discount codes and conversion tracking." },
+                ].map(item => (
+                  <div class="bg-white/[0.03] rounded-xl p-4">
+                    <h5 class="font-semibold text-sm mb-1">{item.title}</h5>
+                    <p class="text-xs text-gray-500 leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Package 2: Operations Autopilot -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-gradient-to-br from-electric-500/5 to-navy-900/50 border-2 border-electric-500/30 rounded-3xl overflow-hidden relative">
+        <div class="absolute top-6 right-6 bg-electric-500 text-navy-950 text-xs font-bold px-4 py-1.5 rounded-full">
+          MOST POPULAR
+        </div>
+        <div class="p-8 md:p-12 lg:p-16">
+          <div class="flex flex-col lg:flex-row gap-12">
+            <div class="lg:w-1/2">
+              <div class="inline-flex items-center gap-2 bg-electric-500/10 text-electric-400 text-xs font-bold px-3 py-1 rounded-full mb-6">
+                PACKAGE 2
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold mb-4">Operations Autopilot</h2>
+              <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                Your back office on autopilot. From client onboarding to invoice collection to executive dashboards &mdash; every operational workflow running without you.
+              </p>
+
+              <div class="flex items-baseline gap-2 mb-8">
+                <span class="text-4xl font-extrabold text-electric-400">$7,500</span>
+                <span class="text-gray-500">one-time setup</span>
+              </div>
+
+              <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-8 py-4 rounded-xl transition-colors">
+                Get Started
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="lg:w-1/2">
+              <h4 class="text-sm font-semibold text-gray-300 mb-6 uppercase tracking-wider">What's Included</h4>
+              <div class="grid sm:grid-cols-2 gap-4">
+                {[
+                  { title: "Client Onboarding System", desc: "Auto-create folders, send welcome emails, set up Slack channels, schedule kickoff calls." },
+                  { title: "Invoice Recovery System", desc: "Escalating payment reminders at 7, 14, and 30 days with payment history alerts." },
+                  { title: "CEO Daily Dashboard", desc: "Morning summary of revenue, leads, support tickets, and traffic with trends." },
+                  { title: "Meeting No-Show Rescuer", desc: "Auto-send rebooking emails with new time slots 10 minutes after a missed call." },
+                  { title: "Expense Report Processor", desc: "AI-powered receipt scanning, auto-categorization, and approval routing." },
+                  { title: "SLA Breach Monitor", desc: "Hourly ticket monitoring with escalation alerts before SLA breaches." },
+                  { title: "Contract Expiration Tracker", desc: "Weekly digest of upcoming renewals with automated outreach sequences." },
+                  { title: "Project Status Aggregator", desc: "Friday afternoon reports pulling status from all active projects automatically." },
+                ].map(item => (
+                  <div class="bg-white/[0.03] rounded-xl p-4">
+                    <h5 class="font-semibold text-sm mb-1">{item.title}</h5>
+                    <p class="text-xs text-gray-500 leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Package 3: Growth Accelerator -->
+  <section class="py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-white/[0.03] border border-white/5 rounded-3xl overflow-hidden">
+        <div class="p-8 md:p-12 lg:p-16">
+          <div class="flex flex-col lg:flex-row gap-12">
+            <div class="lg:w-1/2">
+              <div class="inline-flex items-center gap-2 bg-electric-500/10 text-electric-400 text-xs font-bold px-3 py-1 rounded-full mb-6">
+                PACKAGE 3
+              </div>
+              <h2 class="text-3xl md:text-4xl font-bold mb-4">Growth Accelerator</h2>
+              <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                Scale faster with automated content repurposing, sales pipeline management, churn prevention, and customer success workflows.
+              </p>
+
+              <div class="flex items-baseline gap-2 mb-8">
+                <span class="text-4xl font-extrabold text-electric-400">$6,500</span>
+                <span class="text-gray-500">one-time setup</span>
+              </div>
+
+              <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-8 py-4 rounded-xl transition-colors">
+                Get Started
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+            </div>
+
+            <div class="lg:w-1/2">
+              <h4 class="text-sm font-semibold text-gray-300 mb-6 uppercase tracking-wider">What's Included</h4>
+              <div class="grid sm:grid-cols-2 gap-4">
+                {[
+                  { title: "Content Multiplier", desc: "Auto-repurpose blogs into tweets, LinkedIn posts, and newsletter sections." },
+                  { title: "Deal Stage Automator", desc: "Auto-generate proposals, track negotiations, and alert on competing deals." },
+                  { title: "Churn Risk Detector", desc: "Daily monitoring of usage drops with risk scoring and save play alerts." },
+                  { title: "Meeting Prep Assistant", desc: "Pre-call briefs with company news, past interactions, and talking points." },
+                  { title: "Review Response Drafter", desc: "AI-drafted responses for every review, with escalation for negative ones." },
+                  { title: "Customer Health Dashboard", desc: "Weekly health scores based on usage, support tickets, NPS, and payments." },
+                ].map(item => (
+                  <div class="bg-white/[0.03] rounded-xl p-4">
+                    <h5 class="font-semibold text-sm mb-1">{item.title}</h5>
+                    <p class="text-xs text-gray-500 leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Stack Bundle -->
+  <section class="py-16 md:py-24 bg-white/[0.02]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Want all three?</h2>
+      <p class="text-gray-400 text-lg mb-8">Get the Full Stack Automation Bundle and save $3,000.</p>
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <span class="text-2xl text-gray-500 line-through">$18,500</span>
+        <span class="text-5xl font-extrabold text-electric-400">$15,500</span>
+      </div>
+      <p class="text-gray-500 text-sm mb-8">All 47 workflows across all three packages + $500/mo maintenance & monitoring</p>
+      <a href="/contact" class="inline-flex items-center gap-2 bg-electric-500 hover:bg-electric-400 text-navy-950 font-semibold px-10 py-4 rounded-xl transition-colors text-lg">
+        Book a Discovery Call
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-20 md:py-32">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+      <div class="space-y-6">
+        {[
+          { q: "How long does setup take?", a: "Most packages are fully deployed within 2-3 weeks. We handle everything &mdash; you just review and approve before we flip the switch." },
+          { q: "What tools do you work with?", a: "We build primarily with GoHighLevel, n8n, and direct API integrations. We also work with Zapier, Make, HubSpot, Stripe, Slack, Google Workspace, and 200+ other platforms." },
+          { q: "Do I need to be technical?", a: "Not at all. We handle all the technical work. You'll get a simple dashboard to monitor everything, and we provide training videos for your team." },
+          { q: "What's included in the monthly maintenance?", a: "Workflow monitoring, error resolution, performance optimization, and up to 2 hours of modifications or new micro-automations per month." },
+          { q: "What if I only need one or two specific workflows?", a: "We offer individual workflow builds starting at $800. Book a discovery call and we'll scope exactly what you need." },
+        ].map(item => (
+          <div class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
+            <h3 class="font-semibold text-lg mb-2">{item.q}</h3>
+            <p class="text-gray-400 text-sm leading-relaxed" set:html={item.a} />
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+</Layout>
